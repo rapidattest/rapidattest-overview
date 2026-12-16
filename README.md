@@ -70,7 +70,7 @@ As of December 16, 2026:
 
 ## Who builds it
 
-A solo founder with a background in enterprise cybersecurity audit, HIPAA and privacy, who directs the product and compliance design and builds with AI coding tools.
+**Curtis Wallace, founder.** Background in enterprise cybersecurity audit, HIPAA and privacy. Directs the product and compliance design, and builds with AI coding tools.
 
 ## Rights
 
