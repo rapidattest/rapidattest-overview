@@ -36,10 +36,10 @@ Every U.S. healthcare practice that handles electronic patient data must assess 
 ```mermaid
 flowchart LR
   U[Practice staff] -->|HTTPS, MFA| A[Next.js app on Vercel]
-  A --> D[(PostgreSQL on Supabase, U.S. region)]
-  A --> P[Stripe: payments]
-  D --> N[Daily deadline alerts]
   A -. only text that passes an identifier check .-> C[Claude API: explain and draft]
+  A --> D[(PostgreSQL on Supabase, U.S. region)]
+  D --> N[Daily deadline alerts]
+  A --> P[Stripe: payments]
 ```
 
 TypeScript, React 19 and Next.js 15 for the app; PostgreSQL for data, access rules and audit history.
